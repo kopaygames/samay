@@ -1,0 +1,29 @@
+# SAMAY roadmap
+
+## Milestone 0 — Local Vanilla proof
+- [x] Repository scaffold
+- [x] macOS setup script
+- [x] Vanilla 26.4 bootstrap
+- [ ] First successful local boot
+- [ ] Join from Minecraft client
+- [ ] Verify world persistence after restart
+
+## Milestone 1 — Network foundation
+- [ ] Verify stable Paper build for target Minecraft version
+- [ ] Configure Velocity
+- [ ] Create Lobby backend
+- [ ] Configure secure forwarding
+- [ ] Add PostgreSQL and Redis
+
+## Milestone 2 — Creative
+- [ ] Verify PlotSquared compatibility
+- [ ] Create 256x256 plot world
+- [ ] Configure plot permissions and backups
+- [ ] Add SAMAY Creative plugin
+
+## Milestone 3 — Public beta
+- [ ] BedWars
+- [ ] SkyWars
+- [ ] Arcade
+- [ ] Website and player profiles
+- [ ] Monitoring, backups and load tests
