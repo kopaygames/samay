@@ -1,0 +1,33 @@
+# Runtime / Minecraft
+**/server.jar
+**/*.jar
+**/world/
+**/world_nether/
+**/world_the_end/
+**/logs/
+**/crash-reports/
+infrastructure/**/plugins/
+**/cache/
+**/backups/
+**/libraries/
+**/versions/
+**/eula.txt
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Java / Gradle
+.gradle/
+build/
+out/
+*.class
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
