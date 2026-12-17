@@ -1,11 +1,11 @@
 # SAMAY roadmap
 
-## Milestone 0 — Local Vanilla proof
+## Milestone 0 — Local Vanilla proof (Windows)
 - [x] Repository scaffold
-- [x] macOS setup script
-- [x] Vanilla 26.4 bootstrap
-- [ ] First successful local boot
-- [ ] Join from Minecraft client
+- [x] Windows PowerShell setup script
+- [x] Windows PowerShell run script
+- [ ] First successful local boot on user's Windows PC
+- [ ] Join from Minecraft Java client
 - [ ] Verify world persistence after restart
 
 ## Milestone 1 — Network foundation
